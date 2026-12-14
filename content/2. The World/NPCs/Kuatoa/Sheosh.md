@@ -40,24 +40,34 @@ aliases:
 
 Sheosh is a [[Kua-Toa]] wagon driver who provides transportation for travelers navigating the roads between [[1. Drippledown]] and [[Thundermarch]]. He serves as a reliable source of passage for those seeking to travel between these two locations.
 
+
 ## 📜 Biography
 
+
+
 ### Day 4
+
 Sheosh was first hired by Cryos Frostjaw to provide transportation from [[1. Drippledown]] to [[Thundermarch]].
 
-### Session 03
+### Day 4-6
+
 Following this, Kaelen, Cole, and [[Sally Syndicate]] intimidated Sheosh into taking them to [[Thundermarch]] in his wagon. Sheosh drove the wagon at full-throttle to bypass the guards, stopping only once the party reached the market area of the town. After the party departed, Sheosh returned to [[1. Drippledown]].
 
-### Session 04
+### Day 4 or Day 7-8
+
 Cryos Frostjaw hired Sheosh again to travel to [[Thundermarch]], and subsequently, convinced him to travel even further north. Sheosh fulfilled these requests and departed once his job was complete.
 
-### Day 9
-During a high-stakes pursuit, Kaelen and Cole found Sheosh and convinced him to drive them in his kart while being chased by a group of worg riders.
+### Day 8-9
 
-### Session 05
 Sheosh drove the party to safety to escape the group of worg riders. Following the battle, Cole, Kaelen, and May took Sheosh's larger kart and gave him a smaller one belonging to May. They also rewarded him with a sum of gold greater than he had ever earned before.
+
+### Day 9
+
+During a high-stakes pursuit, Kaelen and Cole found Sheosh and convinced him to drive them in his kart while being chased by a group of worg riders.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** Cole, Kaelen, May, Cryos Frostjaw
 - **Enemies:** Worg riders
+

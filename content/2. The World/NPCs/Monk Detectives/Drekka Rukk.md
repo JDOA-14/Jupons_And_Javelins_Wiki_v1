@@ -40,11 +40,15 @@ aliases:
 
 Drekka Rukk is an [[Aarakocra]] whose history and identity remain a mystery. At this time, she exists as an unrecorded figure within the campaign, with no known affiliations or documented actions.
 
+
 ## 📜 Biography
+
 
 There are currently no recorded events, session notes, or biographical details available for Drekka Rukk. As an unused character, her story remains a blank slate awaiting future development.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** None
 - **Enemies:** None

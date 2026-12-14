@@ -1,10 +1,10 @@
 ---
 aliases:
+  - Mayor Caldus Quince
+  - Mayor Quince
+  - Mayor of Highwatch
+  - Mayor Caldus
 ---
-
-
-> [!warning] THIS IS A WORK IN PROGRESS FILE
-
 > [!infobox]
 > # `Caldus Quince`
 > 
@@ -36,20 +36,23 @@ aliases:
 > **Last seen**
 > `Highwatch`
 
-> *"Insert a memorable quote by or about the character here."*
+> *"Don't forget to try a refreshing Quince's Quelcher while looking at the beautiful views from Highwatch Tower." - Mayor Caldus Quince*
 
-Caldus Quince serves as the charming Half-Elf Mayor of [[Highwatch]], a prominent civic leader known for his charismatic presence and dedication to the city's growth. He currently oversees the administration of the city and acts as the primary authority behind its latest technological marvels.
+Caldus Quince serves as the charming Half-Elf Mayor of [[Highwatch]], a prominent civic leader known for his charismatic presence and dedication to the city's growth. He currently oversees the administration of the city and acts as the primary authority behind its latest technological marvels. He loves his town and genuinely wants it to be amazing for tourists and villagers alike. 
 
-Caldus is currently leading the unveiling of a groundbreaking steam and magic-powered train project, a feat of engineering that represents a significant milestone for [[Highwatch]].
+Caldus most recently unveiled the groundbreaking steam/magic-powered train project, a feat of engineering that represents a significant milestone for [[Highwatch]].
+
+Before the train, Caldus' major project was the creation and production of the world's first Stout Beer -- [[Quince’s Quencher]]'s -- which have been wildly successful in Highwatch. 
 
 ## 📜 Biography
 
-The history of Caldus Quince is defined by his public service and leadership roles within the community of [[Highwatch]].
+### Day 12
 
-### Session Recaps
-The party first encounters Mayor Quince during the official unveiling of the city's new steam and magic-powered train project. During this interaction, he presents himself as a welcoming and charming figure, overseeing the introduction of this innovative transportation system to the public.
+Caldus welcomes The Gang into Highwatch, letting them turn in their several bounties directly to him. The gang are nervous about mentioning Stebonheath, but it slips out — and they mention they don’t like him. Luckily, the mayor reveals he hates Stebonheath as he was constantly was able to halt the progress of the train. 
+
+The Mayor gives them the gold for the bounties and recommends getting his [[Quince’s Quencher]] at the tavern.
 
 ## 🤝 Relationships & Loyalties
 
-- **Allies:** None
-- **Enemies:** None
+
+- **Allies:** Peldo Satch

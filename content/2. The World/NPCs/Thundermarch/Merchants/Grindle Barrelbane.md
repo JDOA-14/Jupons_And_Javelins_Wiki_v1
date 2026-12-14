@@ -40,12 +40,18 @@ aliases:
 
 Grindle Barrelbane is a notable figure in [[Thundermarch]] who operates within the mercenary trade. He serves as a primary point of contact for those seeking to hire professional sellswords and contract laborers for their ventures.
 
+
 ## 📜 Biography
 
-### Session 03
+
+
+### Day 4-6
+
 The party visited Grindle Barrelbane in [[Thundermarch]] to arrange for additional hired help, during which time they successfully recruited the mercenaries [[Fior]] and [[Silch]]. While Grindle currently appears as an octopusfolk, it remains unknown whether he was of this form when the party first encountered him.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** None
 - **Enemies:** None
+

@@ -41,7 +41,9 @@ Archduke Terranus Listler is the Leader of [[2. The World/CLANS/Aethercrysts|The
 
 He has never been seen by [[The Gang]]
 
+
 ## 🤝 Relationships & Loyalties
+
 - **Allies:** [[2. The World/CLANS/Aethercrysts|Aethercrysts]]
 
 

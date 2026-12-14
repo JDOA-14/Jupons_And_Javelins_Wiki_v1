@@ -40,11 +40,15 @@ aliases:
 
 Grathor Stonefist is a resident of the lands surrounding [[Skaldgrym]]. He is primarily known as the father of [[Kyrra Stonefist]].
 
+
 ## 📜 Biography
+
 
 Grathor Stonefist established his home in the region near [[Skaldgrym]], where he lived alongside his partner, [[Petra]]. Together, they raised their daughter, [[Kyrra Stonefist]], who was born to them in the surrounding area.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** None
 - **Enemies:** None

@@ -40,7 +40,9 @@ aliases:
 
 Turbo is a unique and grotesque undead familiar that serves as a loyal companion to Kaelen Stormrage. Manifesting as a flying, grotesque head, Turbo serves the party as a versatile scout, a tactical distraction, and a unique medium for spell delivery.
 
+
 ## 📜 Biography
+
 
 Turbo is a flying grotesque head composed of a unique trifecta of undead components: half ghost, half skeleton, and half zombie. Despite its macabre appearance, Turbo possesses a distinct and gritty personality, speaking with the gravelly tone of an Australian biker and frequently indulging in smoking. 
 
@@ -50,7 +52,9 @@ Beyond its combat utility, Turbo has acted as a spy and assistant, peeking into 
 
 During the events of Day 13, Turbo navigated a perilous cavern filled with deadly beams of light to help secure the *Book of the Skip Ahead* from an individual named [[Alistair Mccant]]. While some records suggest Turbo was "obliterated" during this encounter, the familiar continues to appear in subsequent records, suggesting a resilient—or perhaps supernatural—persistence.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** Kaelen Stormrage (Master), [[Sally Syndicate]] The Smasher, Gronk, Cole, Mae, Cryos.
 - **Enemies:** Orcs, 21 [[Black Rain Mutation]], 2 Bears.

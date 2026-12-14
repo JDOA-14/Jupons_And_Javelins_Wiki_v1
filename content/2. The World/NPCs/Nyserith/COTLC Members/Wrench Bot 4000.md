@@ -40,11 +40,15 @@ aliases:
 
 Wrench Bot 4000 is a Medium-sized humanoid robot that holds the esteemed position of Head of Artificery. As a prominent mechanical entity, it serves as a figure of significant authority and responsibility within its domain.
 
+
 ## 📜 Biography
+
 
 Wrench Bot 4000 serves as the Head of Artificery, a role of significant mechanical authority. Its history is marked by a notable confrontation with the leader of the CotLC, acting headmaster [[Sylak AppleTree]]. During a progression through the [[Challenge Room]], Wrench Bot 4000 was lured into a trap while navigating Floor 1, where it was ultimately defeated.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** None
 - **Enemies:** [[Lester Saffron]]

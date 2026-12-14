@@ -38,5 +38,7 @@ aliases:
 
 Bishop O'Shaun Anklecrest is a Professor at [[1. Nyserith|Nyserith]]. She is the Head of Divine-nation. 
 
+
 ## 🤝 Relationships & Loyalties
+
 - **Allies:** [[2. The World/CLANS/Aethercrysts|Aethercrysts]] [[1. Nyserith|Nyserith]]

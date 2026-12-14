@@ -42,7 +42,9 @@ Orvus Fillorvus was a prominent Headmaster of [[1. Nyserith]] whose legacy is de
 
 It is widely believed that Fillorvus lost his grip on reality, culminating in his supposed flight into the sun. He serves as a cautionary figure within the annals of [[1. Nyserith]], representing the dangers of the arcane and the fragility of the scholarly mind.
 
+
 ## 📜 Biography
+
 
 During the Age of Peace, Orvus Fillorvus served as a Headmaster of [[1. Nyserith]], where he occupied a role of significant academic influence. However, his tenure was marked by a harrowing psychological breakdown involving the interpretation of the *Memoria Receptio*.
 
@@ -50,7 +52,9 @@ Fillorvus claimed to have discovered a terrifying pattern within the records: a 
 
 Following these events, Fillorvus’s mental state deteriorated completely. He ultimately disappeared, with many believing he flew into the sun as a final, tragic manifestation of his madness.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** None
 - **Enemies:** None

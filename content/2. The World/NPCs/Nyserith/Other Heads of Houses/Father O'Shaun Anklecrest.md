@@ -40,10 +40,14 @@ aliases:
 
 
 
+
 ## 📜 Biography
 
 
 
+
+
 ## 🤝 Relationships & Loyalties
+
 
 

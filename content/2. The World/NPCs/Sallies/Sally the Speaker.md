@@ -40,12 +40,18 @@ aliases:
 
 [[Sally Syndicate]] the Speaker serves as the second-in-command of [[Sally Syndicate]]. As a high-ranking member of the organization, she holds a position of significant authority within the group's hierarchy.
 
+
 ## 📜 Biography
 
-### Session 15
+
+
+### Day 17 or Day 26 or Day 29
+
 [[Sally Syndicate]] first appeared in the narrative during Session 15, where she attended the [[Sally Syndicate]] Meeting.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** None listed
 - **Enemies:** None listed
+

@@ -40,16 +40,22 @@ aliases:
 
 [[King Donan Stormpeak]] Stormpeak served as the sovereign of [[Skaldgrym]], holding the throne until his untimely death during the events of Session 12. His reign and the mysterious circumstances surrounding his passing remain a significant point of interest within the realm.
 
+
 ## 📜 Biography
+
 
 The history of [[King Donan Stormpeak]]’s rule is defined by sudden tragedy and the weight of heavy responsibilities.
 
-### Session 12
+
+### Day 17-18
+
 News reports confirmed that [[King Donan Stormpeak]] perished in a freak ship wreck, an event that sent shockwaves through [[Skaldgrym]].
 
 While his personal history is sparse, records of his character during a significant trial reveal a ruler of complex morality; he was a man deeply torn between the impartial demands of justice and his personal loyalties to his family. Despite his passing, the full truth of the circumstances surrounding his death remains a mystery, as the official investigation into the shipwreck remains ongoing.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** None listed
 - **Enemies:** None listed
+

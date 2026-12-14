@@ -40,17 +40,24 @@ aliases:
 
 Borun Root is a human man notable for his unique hairstyle, which features a combination of a bowl cut and a mullet. He has appeared in both historical visions and active group interactions.
 
+
 ## 📜 Biography
 
-### Session 01 Recap - Flashbacks
+
+
+### Day 1-2
+
 Borun Root appears in a flashback experienced by Gronk. In this vision, he is seen alongside Flatomir Chelf, where the two appear to have shot Cuddleclaw with a cannon.
 
-### Session 08 Recap
+### Day 11-13
+
 During a meeting held on a train departing from Highwatch, Borun Root was present among the attendees. His involvement in the meeting ended abruptly when he was teleported away by the Dragon-Aura-Faced Man.
 
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** [[Flatomir Chelf]], [[Dragon-Aura-Faced Man|The Dragon-Aura-Faced Man]]
 - **Enemies:** [[Gronk Shadowfang|Gronk]] (probably)
 
 ---
+

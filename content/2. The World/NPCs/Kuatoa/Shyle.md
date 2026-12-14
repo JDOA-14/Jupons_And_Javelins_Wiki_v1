@@ -40,12 +40,18 @@ aliases:
 
 Shyle is a curt and abrasive [[Kua-Toa]] who resides alongside his roommates, [[Shisha]] and [[Shorsh]]. Known for his rude demeanor, he serves as a notable resident within the party's immediate surroundings.
 
+
 ## 📜 Biography
 
-### Session 02
+
+
+### Day 3-4
+
 The party first meets Shyle at his residence. During this encounter, Shyle permits the party to search the premises, providing them with access to the property for their investigation.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** [[Shisha]], [[Shorsh]]
 - **Enemies:** None
+

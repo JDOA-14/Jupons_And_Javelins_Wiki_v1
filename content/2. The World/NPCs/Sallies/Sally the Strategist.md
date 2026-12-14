@@ -40,12 +40,18 @@ aliases:
 
 [[Sally Syndicate]] the Strategist is an NPC who makes her appearance during the events of Session 15. She is a key participant in a significant meeting, establishing her presence within the campaign narrative as a notable figure for the party to interact with.
 
+
 ## 📜 Biography
 
-### Session 15
+
+
+### Day 17 or Day 26 or Day 29
+
 [[Sally Syndicate]] is involved in the **[[Sally Syndicate]] Meeting**.
 
 ## 🤝 Relationships & Loyalties
 
+
 - **Allies:** None
 - **Enemies:** None
+

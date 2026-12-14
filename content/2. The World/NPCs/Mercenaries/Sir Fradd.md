@@ -40,7 +40,9 @@ aliases:
 
 Sir Fradd is a stoic human mercenary who blends the disciplined martial prowess of a fighter with the holy convictions of a paladin. Serving as a primary combatant within his mercenary company, he is known for his durability and role as a tank, frequently standing at the vanguard to absorb damage and protect his allies while engaging enemies in heavy combat.
 
+
 ## 📜 Biography
+
 
 During the events of Day 10, Sir Fradd played a vital role in the rescue of Cryos, Gronk, and [[Sally Syndicate]] from an orc prison at [[Camp Bearblood]]. This successful extraction provided the party with crucial information, including maps of Orc and Bearfolk movements and details regarding a truce meeting planned by [[Stebonheath]].
 
@@ -48,7 +50,9 @@ Sir Fradd has also been instrumental in stealth and investigative efforts. He pa
 
 On the battlefield, Sir Fradd’s role as a protector is most evident during high-stakes skirmishes. He and [[Sally Syndicate]] The Smasher worked together to intercept a "Farm Freak" on the rooftops to prevent it from further damaging crumbling houses. Furthermore, Sir Fradd served as the primary tank during a fierce battle against a large beast, holding the front line alongside [[Sally Syndicate]] The Smasher while receiving ranged support from [[Sally the Sellout]], Cryos, and [[Myranda]].
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** [[Myranda]], [[Sally the Sellout]], Cryos, Gronk, Cole Le Fev, Kaelen Stormrage, May Mistbrooke
 - **Enemies:** Orcs, Bearfolk, Farm Freak (beast)

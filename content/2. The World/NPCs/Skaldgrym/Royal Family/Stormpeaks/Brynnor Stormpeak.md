@@ -1,9 +1,6 @@
 ---
 aliases:
----
-
-
-```statblock
+---```statblock
 layout: Basic 5e Layout
 image:
 name: King Brynnor Stormpeak
@@ -81,9 +78,7 @@ legendary_actions:
  desc: "One creature Brynnor can see within 30 feet must succeed on a DC 15 Wisdom saving throw or lose its reaction until the start of its next turn."
 ```
 
-
-
-
+## 📜 Biography
 
 ### Notes:
 
@@ -94,4 +89,3 @@ Son of [[King Donan Stormpeak]].
 As of Session 12, is now the new king of [[Skaldgrym]]
 
 Accused by Kaelin of framing him in an attempt to get rid of him.
-

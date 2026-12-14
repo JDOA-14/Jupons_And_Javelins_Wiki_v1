@@ -40,7 +40,9 @@ aliases:
 
 [[Helga Brightrun]] is a covert operative who initially infiltrated the party under the guise of a humble maid named [[Helga Brightrun]]. While traveling through [[Thundermarch]] and [[Highwatch]], she worked alongside the group before ultimately turning against her contract with [[Sally Syndicate]] to align herself with the party's interests.
 
+
 ## 📜 Biography
+
 
 [[Sally Syndicate]] first joined the party in [[Thundermarch]], appearing alongside [[Captain Verrik]], [[King Selos SkySplitter]], [[Prince Sier SkySplitter]], [[Leif LúmëLóke]], and [[Stebonheath]]. During this time, she accepted a mission to clear the hamlet of [[Mistthrow]] of Orc presence and was associated with the group that went missing during the events of [[Black Rain]].
 
@@ -48,7 +50,9 @@ On Day 11, she revealed her true identity as [[Helga Brightrun]], shedding her p
 
 While [[Sally Syndicate]]'s history involves working with [[Stebonheath]] to steal the [[Thundermarch]] crown and pearl, her decision to join the party's journey to [[Highwatch]] was driven by a need to clear "loose ends" regarding her betrayal of [[Sally Syndicate]]. Though she appears to trust the gang, she eventually departed the group due to escalating dangers, leaving behind a hidden clue for [[Sally Syndicate]] The Smasher regarding a meeting on a train.
 
+
 ## 🤝 Relationships & Loyalties
+
 
 - **Allies:** The Gang
 - **Enemies:** [[Sally Syndicate]] Syndicate
